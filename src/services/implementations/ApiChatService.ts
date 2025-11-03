@@ -85,6 +85,7 @@ export class ApiChatService implements ChatService {
       ...options,
       headers,
       body, // use the possibly stringified body
+      credentials: 'include', // Include cookies for session-based auth
     };
 
     // 6) make the fetch request
